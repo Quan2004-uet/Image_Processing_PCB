@@ -34,3 +34,6 @@ def align_image(img_ref, img_target):
     
     aligned = cv2.warpPerspective(img_target, H, (w, h))
     return aligned
+
+
+

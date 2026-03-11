@@ -106,10 +106,16 @@ def main():
     
     # Trigger lần đầu
     mouse_callback(cv2.EVENT_MOUSEMOVE, 0, 0, 0, 0)
+
     
-    print("Press any key to exit.")
-    cv2.waitKey(0)
-    cv2.destroyAllWindows()
+    print("Close the window to exit")
+    while True: 
+        if cv2.getWindowProperty("Smart Inspection", cv2.WND_PROP_VISIBLE) < 1:
+            break 
+        key = cv2.waitKey(30) & 0xFF
+        if key == 27: #esc
+            break
+    cv2.destroyAllWindows
 
 if __name__ == "__main__":
     main()

@@ -26,7 +26,7 @@ python main.py
 ![Match](result/align_match.jpg)
 
 ### Alignment
-![Align](result/alignment.jpg.jpg)
+![Align](result/alignment.jpg)
 
 - Difference Map: Difference between Reference image and Target image after alignment 
 - Strict Thresh: Thresholding use Binary(x, y)
